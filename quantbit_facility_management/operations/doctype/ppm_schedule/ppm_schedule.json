@@ -1,0 +1,216 @@
+{
+ "actions": [],
+ "creation": "2026-04-07 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+
+ "field_order": [
+  "sec_gzivu",
+  "naming_series",
+  "schedule_name",
+  "ppm_id",
+  "ppm_type",
+  "service_category",
+  "service_group",
+  "col_emucr",
+  "status",
+  "fm_contract",
+
+  "sec_pnfvp",
+  "asset_type",
+  "cafm_asset",
+  "col_ghswo",
+  "unit_asset",
+  "property",
+  "asset_code",
+  "asset_name",
+  "asset_category",
+  "property_code",
+  "property_name",
+  "zone_code",
+  "sub_zone_code",
+  "base_unit_code",
+
+  "sec_client",
+  "client_code",
+  "client_name",
+  "contract_code",
+  "contract_group",
+
+  "sec_bzypd",
+  "frequency",
+  "planned_duration",
+  "next_run_date",
+  "col_asiof",
+  "last_run_date",
+  "last_done_date",
+  "next_due_date",
+  "ppm_wo_number",
+  "overdue_days",
+
+  "assigned_to",
+  "assigned_staff_code",
+  "assigned_technician",
+
+  "sec_ygkbe",
+  "checklist_template",
+  "checklist_reference",
+
+  "estimated_spares",
+
+  "sec_vmvns",
+  "notes"
+ ],
+
+ "fields": [
+
+  { "fieldname": "sec_gzivu", "fieldtype": "Section Break", "label": "Identity" },
+
+  { "fieldname": "naming_series", "fieldtype": "Select", "label": "Series", "options": "PPM-.####", "reqd": 1 },
+
+  { "fieldname": "schedule_name", "fieldtype": "Data", "label": "Schedule Name", "reqd": 1, "bold": 1, "in_list_view": 1 },
+
+  { "fieldname": "ppm_id", "fieldtype": "Data", "label": "PPM ID" },
+
+  { "fieldname": "ppm_type", "fieldtype": "Data", "label": "PPM Type" },
+
+  { "fieldname": "service_category", "fieldtype": "Link", "label": "Service Category", "options": "Service Category", "in_list_view": 1 },
+
+  { "fieldname": "service_group", "fieldtype": "Data", "label": "Service Group" },
+
+  { "fieldname": "col_emucr", "fieldtype": "Column Break" },
+
+  { "fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "Scheduled\nOverdue\nCompleted", "default": "Scheduled", "in_list_view": 1 },
+
+  { "fieldname": "fm_contract", "fieldtype": "Link", "label": "FM Contract", "options": "FM Contract" },
+
+  { "fieldname": "sec_pnfvp", "fieldtype": "Section Break", "label": "Asset" },
+
+  { "fieldname": "asset_type", "fieldtype": "Select", "label": "Asset Type", "options": "Building Asset\nUnit Asset", "reqd": 1 },
+
+  { "fieldname": "cafm_asset", "fieldtype": "Link", "label": "CAFM Asset", "options": "CAFM Asset" },
+
+  { "fieldname": "col_ghswo", "fieldtype": "Column Break" },
+
+  { "fieldname": "unit_asset", "fieldtype": "Link", "label": "Unit Asset", "options": "Unit Asset" },
+
+  { "fieldname": "property", "fieldtype": "Link", "label": "Property", "options": "Property", "in_list_view": 1 },
+
+  { "fieldname": "asset_code", "fieldtype": "Data", "label": "Asset Code" },
+
+  { "fieldname": "asset_name", "fieldtype": "Data", "label": "Asset Name" },
+
+  { "fieldname": "asset_category", "fieldtype": "Data", "label": "Asset Category" },
+
+  { "fieldname": "property_code", "fieldtype": "Data", "label": "Property Code" },
+
+  { "fieldname": "property_name", "fieldtype": "Data", "label": "Property Name" },
+
+  { "fieldname": "zone_code", "fieldtype": "Data", "label": "Zone Code" },
+
+  { "fieldname": "sub_zone_code", "fieldtype": "Data", "label": "Sub Zone Code" },
+
+  { "fieldname": "base_unit_code", "fieldtype": "Data", "label": "Base Unit Code" },
+
+  { "fieldname": "sec_client", "fieldtype": "Section Break", "label": "Client & Contract" },
+
+  { "fieldname": "client_code", "fieldtype": "Data", "label": "Client Code" },
+
+  { "fieldname": "client_name", "fieldtype": "Data", "label": "Client Name" },
+
+  { "fieldname": "contract_code", "fieldtype": "Data", "label": "Contract Code" },
+
+  { "fieldname": "contract_group", "fieldtype": "Data", "label": "Contract Group" },
+
+  { "fieldname": "sec_bzypd", "fieldtype": "Section Break", "label": "Schedule & Assignment" },
+
+  { "fieldname": "frequency", "fieldtype": "Select", "label": "Frequency", "options": "Daily\nWeekly\nMonthly\nQuarterly\nSemi-Annual\nAnnual", "reqd": 1, "in_list_view": 1 },
+
+  { "fieldname": "planned_duration", "fieldtype": "Float", "label": "Planned Duration (hrs)" },
+
+  { "fieldname": "next_run_date", "fieldtype": "Date", "label": "Next Run Date", "reqd": 1, "in_list_view": 1 },
+
+  { "fieldname": "col_asiof", "fieldtype": "Column Break" },
+
+  { "fieldname": "last_run_date", "fieldtype": "Date", "label": "Last Run Date", "read_only": 1 },
+
+  { "fieldname": "last_done_date", "fieldtype": "Date", "label": "Last Done Date" },
+
+  { "fieldname": "next_due_date", "fieldtype": "Date", "label": "Next Due Date" },
+
+  { "fieldname": "ppm_wo_number", "fieldtype": "Data", "label": "PPM WO Number" },
+
+  { "fieldname": "overdue_days", "fieldtype": "Int", "label": "Overdue By (days)" },
+
+  { "fieldname": "assigned_to", "fieldtype": "Link", "label": "Technician", "options": "Technician" },
+
+  { "fieldname": "assigned_staff_code", "fieldtype": "Data", "label": "Assigned To (Staff Code)" },
+
+  { "fieldname": "assigned_technician", "fieldtype": "Data", "label": "Assigned Technician" },
+
+  { "fieldname": "sec_ygkbe", "fieldtype": "Section Break", "label": "Checklist" },
+
+  { "fieldname": "checklist_template", "fieldtype": "Link", "label": "Checklist Template", "options": "Checklist Template" },
+
+  { "fieldname": "checklist_reference", "fieldtype": "Data", "label": "Checklist Reference" },
+
+  { "fieldname": "estimated_spares", "fieldtype": "Currency", "label": "Estimated Spares (OMR)" },
+
+  { "fieldname": "sec_vmvns", "fieldtype": "Section Break", "label": "Notes" },
+
+  { "fieldname": "notes", "fieldtype": "Small Text", "label": "Notes" }
+
+ ],
+
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-04-07 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Operations",
+ "name": "PPM Schedule",
+ "owner": "Administrator",
+
+ "permissions": [
+  {
+   "role": "FM Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Supervisor",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1
+  },
+  {
+   "role": "Technician",
+   "read": 1
+  },
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1
+  }
+ ],
+
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "naming_rule": "By naming_series field",
+ "naming_series": "PPM-.####",
+ "title_field": "schedule_name"
+}
